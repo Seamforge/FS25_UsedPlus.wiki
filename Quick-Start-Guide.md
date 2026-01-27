@@ -1,0 +1,110 @@
+# Quick Start Guide
+
+## Key Controls
+
+| Action | Control |
+|--------|---------|
+| **Finance Manager** | **Shift+F** anywhere |
+| **Search Used Vehicles** | **U** in shop |
+| **Repair/Repaint Vehicle** | Click owned vehicle on map |
+| **Buy/Lease Land** | Click unowned field on map |
+
+---
+
+## Buying Your First Vehicle
+
+### Option 1: Finance (Recommended for expensive equipment)
+
+1. Go to the **Shop**
+2. Select any vehicle
+3. Click **Buy** → Opens Unified Purchase Dialog
+4. Choose **Finance** mode
+5. Adjust:
+   - **Down Payment** (0-50% depending on credit)
+   - **Loan Term** (1-15 years)
+   - **Cash Back** (optional, for working capital)
+6. Click **Confirm**
+
+Your monthly payment will be deducted automatically.
+
+### Option 2: Lease (Lower monthly payments)
+
+1. Same as above, but choose **Lease** mode
+2. Lower monthly payments than financing
+3. At lease end: Return, Buyout, or Renew
+
+### Option 3: Search for Used
+
+1. Press **U** in the shop (or click "Search Used")
+2. Choose an **Agent Tier**:
+   - **Local** ($500) - 5% discount, small selection
+   - **Regional** ($2,000) - 15% discount, medium selection
+   - **National** ($5,000) - 30% discount, best selection
+3. Wait for search to complete
+4. **Inspect** the vehicle to check quality
+5. **Negotiate** the price
+6. Purchase with Cash, Finance, or Lease
+
+---
+
+## Managing Your Finances
+
+Press **Shift+F** to open the Finance Manager.
+
+### Finances Tab
+- View all active loans and leases
+- Make payments (Skip, Minimum, Standard, Double, Custom)
+- Early payoff with interest savings
+- See payment history
+
+### Credit Report Tab
+- Your credit score (300-850)
+- Payment history breakdown
+- Credit factors explained
+
+### Searches Tab
+- Active agent searches
+- Found vehicle listings
+- Pending inspections
+
+### Sales Tab
+- Vehicles listed for sale
+- Incoming offers
+- Accept/decline/counter
+
+---
+
+## Building Credit
+
+**Start:** 650 (Fair)
+**Goal:** 750+ (Excellent)
+
+| Action | Credit Impact |
+|--------|---------------|
+| On-time payment | **+5 points** |
+| Pay off loan early | **+50 points** |
+| Miss a payment | **-25 points** |
+| Asset seized | **-100 points** |
+
+Better credit unlocks:
+- Lower interest rates
+- Longer loan terms
+- Lower down payment requirements
+
+---
+
+## Tips for New Players
+
+1. **Start small** - Finance a cheap tractor first to build credit
+2. **Never miss payments** - The credit hit is severe
+3. **Inspect before buying used** - DNA determines long-term reliability
+4. **Check the weather** - Negotiate on bad weather days for better deals
+5. **Don't insult sellers** - Lowball too hard and they walk away forever
+
+---
+
+## Next Steps
+
+- Learn about [[Credit Scoring]] to maximize your financial power
+- Understand [[Vehicle DNA]] to avoid buying lemons
+- Explore the [[Used Marketplace]] for deals

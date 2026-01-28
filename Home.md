@@ -23,6 +23,7 @@ UsedPlus brings **real financial consequences** to Farming Simulator 25:
 - **Search for used vehicles** through agent networks
 - **Negotiate prices** with sellers who have personalities
 - **Build credit** through on-time payments (or destroy it by missing them)
+- **Every vehicle is unique** - some are reliable workhorses, others are money-pit lemons
 - **Maintain equipment** or face malfunctions
 
 This isn't "feature soup" - it's an **interconnected economic simulation** where your decisions ripple across systems.

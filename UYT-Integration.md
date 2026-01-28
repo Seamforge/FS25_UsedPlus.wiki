@@ -1,5 +1,10 @@
 # UYT Integration
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_tire.png" width="96">
+</p>
+
+
 > **Use Up Your Tyres + UsedPlus = Realistic tire economics**
 
 ## Overview

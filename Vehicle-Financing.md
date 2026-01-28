@@ -1,5 +1,10 @@
 # Vehicle Financing
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="96">
+</p>
+
+
 **Transform how you acquire equipment on your farm**
 
 Vehicle Financing in UsedPlus replaces the vanilla "buy or lease" dichotomy with a realistic financing system that mirrors real-world farm equipment loans. Instead of paying full price upfront or being locked into a lease, you can finance any vehicle or implement with flexible terms ranging from 1 to 15 years.
@@ -81,7 +86,7 @@ Vehicle Financing in UsedPlus replaces the vanilla "buy or lease" dichotomy with
 
 ---
 
-## Loan Terms
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/loan_doc.png" width="32" align="absmiddle"> Loan Terms
 
 ### Available Term Lengths
 
@@ -164,7 +169,7 @@ You can finance up to **100% of the purchase price** (0% down with Excellent cre
 
 ---
 
-## Interest Rates
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/percentage.png" width="32" align="absmiddle"> Interest Rates
 
 ### Base Interest Rates
 

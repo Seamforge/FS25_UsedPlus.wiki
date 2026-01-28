@@ -1,5 +1,10 @@
 # Trade-In System
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trade_in.png" width="96">
+</p>
+
+
 > **50-65% instant value. Skip the waiting. Pay the convenience fee.**
 
 ## Table of Contents
@@ -37,7 +42,7 @@ Trade-ins let you **instantly convert vehicles into down payment credit** when p
 
 ---
 
-## How It Works
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trade_in.png" width="32" align="absmiddle"> How It Works
 
 ### Trading In a Vehicle
 

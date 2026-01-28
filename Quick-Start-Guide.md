@@ -1,5 +1,10 @@
 # Quick Start Guide
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="96">
+</p>
+
+
 ## Key Controls
 
 | Action | Control |

@@ -1,5 +1,10 @@
 # Vehicle Leasing Guide
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lease.png" width="96">
+</p>
+
+
 A comprehensive guide to leasing vehicles and equipment in FS25_UsedPlus.
 
 ---
@@ -82,7 +87,7 @@ You can also view all active leases in the **Finance Manager** (Shift+F or ESC M
 
 ---
 
-## Lease Terms
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/calendar.png" width="32" align="absmiddle"> Lease Terms
 
 UsedPlus offers flexible lease terms from 1 to 5 years.
 

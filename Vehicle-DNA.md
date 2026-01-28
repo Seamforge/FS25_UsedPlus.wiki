@@ -1,4 +1,9 @@
-# Vehicle DNA - The Hidden Quality System
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/inspect.png" width="96">
+</p>
+
+
 
 > *"In 30 years, I've seen maybe a dozen this well built."*
 >
@@ -47,7 +52,7 @@ While DNA is technically a continuous scale (0.0-1.0), it's helpful to think in 
 | 🍋 **Lemon** | 0.00-0.29 | The money pit. Each repair makes it worse. Death spiral. |
 | 🔧 **Average** | 0.30-0.69 | Standard build. Normal degradation. What most players expect. |
 | 💪 **Workhorse** | 0.70-0.89 | Quality build. Minimal degradation. Treats you right if you treat it right. |
-| ⭐ **Legendary** | 0.90-1.00 | The unicorn. Immune to repair degradation. Can last forever with proper care. |
+| ⭐ **Legendary** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/quality_star.png" width="20" align="absmiddle"> | 0.90-1.00 | The unicorn. Immune to repair degradation. Can last forever with proper care. |
 
 ### The Death Spiral (Lemons)
 

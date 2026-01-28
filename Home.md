@@ -33,34 +33,34 @@ This isn't "feature soup" - it's an **interconnected economic simulation** where
 ## Quick Navigation
 
 ### Getting Started
-- [[Installation]]
-- [[Quick Start Guide]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[Installation]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[Quick Start Guide]]
 
 ### Core Features
-- [[Credit Scoring]] - Your 300-850 score gates everything
-- [[Vehicle Financing]] - 1-15 year terms, credit-based rates
-- [[Vehicle Leasing]] - Lower payments, balloon at end
-- [[Land Financing]] - Up to 30 years for fields
-- [[Used Marketplace]] - Agent-based buying and selling
-- [[Trade-In System]] - 50-65% instant value
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/credit_score.png" width="20" align="absmiddle"> [[Credit Scoring]] - Your 300-850 score gates everything
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="20" align="absmiddle"> [[Vehicle Financing]] - 1-15 year terms, credit-based rates
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lease.png" width="20" align="absmiddle"> [[Vehicle Leasing]] - Lower payments, balloon at end
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="20" align="absmiddle"> [[Land Financing]] - Up to 30 years for fields
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/search.png" width="20" align="absmiddle"> [[Used Marketplace]] - Agent-based buying and selling
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trade_in.png" width="20" align="absmiddle"> [[Trade-In System]] - 50-65% instant value
 
 ### Advanced Features
-- [[Vehicle DNA]] - Lemons, workhorses, and legendaries
-- [[Negotiation System]] - Weather affects outcomes
-- [[Malfunctions]] - 15+ failure types from neglect
-- [[OBD Scanner]] - Field diagnostics tool
-- [[Service Truck]] - Restore reliability ceiling
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/inspect.png" width="20" align="absmiddle"> [[Vehicle DNA]] - Lemons, workhorses, and legendaries
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/handshake.png" width="20" align="absmiddle"> [[Negotiation System]] - Weather affects outcomes
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_warning.png" width="20" align="absmiddle"> [[Malfunctions]] - 15+ failure types from neglect
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_diagnostics.png" width="20" align="absmiddle"> [[OBD Scanner]] - Field diagnostics tool
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/vehicle.png" width="20" align="absmiddle"> [[Service Truck]] - Restore reliability ceiling
 
 ### Compatibility
-- [[RVB Integration]] - Real Vehicle Breakdowns
-- [[UYT Integration]] - Use Up Your Tyres
-- [[Other Mod Compatibility]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/sys_engine.png" width="20" align="absmiddle"> [[RVB Integration]] - Real Vehicle Breakdowns
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_tire.png" width="20" align="absmiddle"> [[UYT Integration]] - Use Up Your Tyres
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/agent.png" width="20" align="absmiddle"> [[Other Mod Compatibility]]
 
 ### Reference
-- [[Settings and Configuration]]
-- [[Console Commands]]
-- [[FAQ]]
-- [[For Mod Developers]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[Settings and Configuration]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[Console Commands]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[FAQ]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> [[For Mod Developers]]
 
 ---
 

@@ -1,5 +1,10 @@
 # Service Truck
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/vehicle.png" width="96">
+</p>
+
+
 > **GMC C7000 Service Truck. Restore reliability ceiling. The only permanent fix.**
 
 ## Overview

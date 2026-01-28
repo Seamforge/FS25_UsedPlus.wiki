@@ -1,22 +1,28 @@
 # Credit Scoring
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/credit_score.png" width="96">
+</p>
+
 Your credit score (300-850) is the foundation of UsedPlus's financial system. It **gates what you can do** and **determines your costs**.
 
 ## Credit Ranges
 
 | Score | Rating | Interest Modifier | Max Vehicle Term | Max Land Term |
 |-------|--------|-------------------|------------------|---------------|
-| 750+ | **Excellent** | -1.5% | 15 years | 30 years |
-| 700-749 | **Good** | -0.5% | 15 years | 20 years |
-| 650-699 | **Fair** | +0.5% | 10 years | 15 years |
-| 600-649 | **Poor** | +1.5% | 5 years | 10 years |
-| <600 | **Very Poor** | +3.0% | 5 years | May be denied |
+| 750+ | **Excellent** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_good.png" width="16" align="absmiddle"> | -1.5% | 15 years | 30 years |
+| 700-749 | **Good** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_good.png" width="16" align="absmiddle"> | -0.5% | 15 years | 20 years |
+| 650-699 | **Fair** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_pending.png" width="16" align="absmiddle"> | +0.5% | 10 years | 15 years |
+| 600-649 | **Poor** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_bad.png" width="16" align="absmiddle"> | +1.5% | 5 years | 10 years |
+| <600 | **Very Poor** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_bad.png" width="16" align="absmiddle"> | +3.0% | 5 years | May be denied |
 
 ## Starting Credit
 
 New games start at **650 (Fair)**. You need to build from there.
 
-## Building Credit
+---
+
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trend_up.png" width="32" align="absmiddle"> Building Credit
 
 | Action | Impact |
 |--------|--------|
@@ -30,7 +36,9 @@ New games start at **650 (Fair)**. You need to build from there.
 3. **Pay off early when possible** - The +50 bonus is significant
 4. **Multiple small loans > one big loan** - More payment opportunities
 
-## Destroying Credit
+---
+
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trend_down.png" width="32" align="absmiddle"> Destroying Credit
 
 | Action | Impact |
 |--------|--------|
@@ -44,6 +52,8 @@ Miss two payments: -50 points total
 Asset seized: -100 more points
 
 You can go from 700 (Good) to 525 (Very Poor) in a single bad month.
+
+---
 
 ## Credit-Gated Features
 
@@ -76,11 +86,17 @@ Base rate varies by economic conditions. Your credit modifier is added:
 - Poor: Base + 1.5%
 - Very Poor: Base + 3.0%
 
+---
+
 ## Viewing Your Credit
+
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> **Tip:** Press **Shift+F** to open Finance Manager
 
 1. Press **Shift+F** to open Finance Manager
 2. Go to **Credit Report** tab
 3. See your score, rating, and detailed breakdown
+
+---
 
 ## Recovery Strategies
 
@@ -100,6 +116,6 @@ If you're about to miss payments:
 ---
 
 **Related:**
-- [[Vehicle Financing]]
-- [[Vehicle Leasing]]
-- [[Land Financing]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="16" align="absmiddle"> [[Vehicle Financing]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lease.png" width="16" align="absmiddle"> [[Vehicle Leasing]]
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="16" align="absmiddle"> [[Land Financing]]

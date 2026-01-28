@@ -1,5 +1,10 @@
 # Malfunctions
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_warning.png" width="96">
+</p>
+
+
 > **Neglect has consequences. 15+ failure types. Prevention is cheaper than repair.**
 
 ## Overview
@@ -40,7 +45,7 @@ At 800 hours, this lemon has ~40% chance of engine problems.
 
 ## Malfunction Types
 
-### Engine System (5 types)
+### <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/sys_engine.png" width="24" align="absmiddle"> Engine System (5 types)
 
 | Malfunction | Symptoms | Performance Impact | Repair Cost |
 |-------------|----------|-------------------|-------------|
@@ -50,7 +55,7 @@ At 800 hours, this lemon has ~40% chance of engine problems.
 | **Fuel System** | Hard starting, stalling | Random power drops | \$500-1,500 |
 | **Timing Belt** | Metallic noise | Catastrophic if it snaps | \$2,000-5,000 |
 
-### Hydraulic System (4 types)
+### <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/sys_hydraulic.png" width="24" align="absmiddle"> Hydraulic System (4 types)
 
 | Malfunction | Symptoms | Performance Impact | Repair Cost |
 |-------------|----------|-------------------|-------------|
@@ -59,7 +64,7 @@ At 800 hours, this lemon has ~40% chance of engine problems.
 | **Valve Stuck** | Implements won't move | Specific functions dead | \$800-2,000 |
 | **Pressure Loss** | Weak lifting | Can't lift full loads | \$600-1,800 |
 
-### Electrical System (3 types)
+### <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/sys_electrical.png" width="24" align="absmiddle"> Electrical System (3 types)
 
 | Malfunction | Symptoms | Performance Impact | Repair Cost |
 |-------------|----------|-------------------|-------------|

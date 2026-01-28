@@ -1,5 +1,10 @@
 # FS25_UsedPlus - Frequently Asked Questions (FAQ)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="96">
+</p>
+
+
 **Version:** 2.9.5
 **Last Updated:** 2026-01-27
 

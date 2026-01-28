@@ -1,5 +1,10 @@
 # Land Financing
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="96">
+</p>
+
+
 > **30-year terms. Lower rates. Expand your farm without draining cash.**
 
 ## Table of Contents

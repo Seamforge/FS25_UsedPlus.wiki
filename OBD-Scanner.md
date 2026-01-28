@@ -1,5 +1,10 @@
 # OBD Scanner  
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/fsk_diagnostics.png" width="96">
+</p>
+
+
 > **Field diagnostics. 80% repair cap. One-time use per system.**
 
 ## Overview

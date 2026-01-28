@@ -1,5 +1,10 @@
 # Negotiation System - FS25_UsedPlus Wiki
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/handshake.png" width="96">
+</p>
+
+
 **Version:** 2.6.0+
 **Last Updated:** 2026-01-27
 
@@ -44,7 +49,7 @@ When you find a used vehicle through an agent and complete the inspection, you c
 
 ---
 
-## Seller Personalities
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/agent.png" width="32" align="absmiddle"> Seller Personalities
 
 Each used vehicle listing is assigned a **hidden seller personality** that determines their negotiation behavior. The personality is tied to the vehicle's underlying qualities - you'll need to pay attention to patterns to understand why some sellers are desperate while others are immovable.
 
@@ -105,7 +110,7 @@ Your 80% offer → ACCEPTED (above 79% threshold)
 
 ---
 
-## Weather Bonuses
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/calendar.png" width="32" align="absmiddle"> Weather Bonuses
 
 Bad weather makes sellers anxious to close deals. Check the weather forecast before negotiating for significant advantages.
 
@@ -140,7 +145,7 @@ Same 70% offer on a sunny day → REJECTED
 
 ---
 
-## Offer Strategies
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/offer.png" width="32" align="absmiddle"> Offer Strategies
 
 ### Safe Offer Ranges by Personality
 

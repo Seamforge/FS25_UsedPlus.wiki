@@ -1,5 +1,10 @@
 # Used Marketplace
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/search.png" width="96">
+</p>
+
+
 The Used Marketplace lets you buy and sell pre-owned vehicles through an agent network system.
 
 ## Buying Used Vehicles

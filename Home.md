@@ -19,8 +19,8 @@
 UsedPlus brings **real financial consequences** to Farming Simulator 25:
 
 - **Finance vehicles** with credit checks and interest rates
-- **Finance buildings & placeables** - sheds, silos, production buildings (first-of-its-kind!)
-- **Finance land & fields** - up to 30-year terms (also first-of-its-kind!)
+- **Finance buildings & placeables** - sheds, silos, production buildings
+- **Finance or lease land & fields** - up to 30-year terms
 - **Lease equipment** with balloon payments
 - **Search for used vehicles** through agent networks
 - **Negotiate prices** with sellers who have personalities

@@ -5,8 +5,8 @@
 </p>
 
 
-**Version:** 2.9.5
-**Last Updated:** 2026-01-27
+**Version:** 2.10.0
+**Last Updated:** 2026-02-01
 
 ---
 
@@ -14,15 +14,16 @@
 
 1. [Installation & Setup](#installation--setup)
 2. [Credit & Financing](#credit--financing)
-3. [Used Marketplace](#used-marketplace)
-4. [Selling & Trading](#selling--trading)
-5. [Negotiation](#negotiation)
-6. [Maintenance & Repairs](#maintenance--repairs)
-7. [OBD Scanner & Field Service Kit](#obd-scanner--field-service-kit)
-8. [Service Truck](#service-truck)
-9. [Multiplayer](#multiplayer)
-10. [Compatibility & Conflicts](#compatibility--conflicts)
-11. [Troubleshooting](#troubleshooting)
+3. [Building & Placeable Financing](#building--placeable-financing)
+4. [Used Marketplace](#used-marketplace)
+5. [Selling 4. [Selling & Trading] Trading](#selling--trading)
+6. [Negotiation](#negotiation)
+7. [Maintenance 6. [Maintenance & Repairs] Repairs](#maintenance--repairs)
+8. [OBD Scanner & Field Service Kit](#obd-scanner--field-service-kit)
+9. [Service Truck](#service-truck)
+10. [Multiplayer](#multiplayer)
+11. [Compatibility 10. [Compatibility & Conflicts] Conflicts](#compatibility--conflicts)
+12. [Troubleshooting](#troubleshooting)
 
 ---
 
@@ -170,7 +171,110 @@ Yes, but with consequences:
 
 **No prepayment penalty** - the payoff amount is just remaining principal plus accrued interest.
 
+
 ---
+
+## Building & Placeable Financing
+
+### Can I finance buildings and placeables?
+
+**Yes!** As of v2.10.0, you can finance ANY placeable including:
+- Sheds and silos
+- Animal pens and pastures
+- Production buildings
+- Decorations and infrastructure
+- ALL placeable categories
+
+This is a **first-of-its-kind** feature in the FS25 modding community!
+
+### What are the requirements for building financing?
+
+Building financing has stricter requirements than vehicle financing:
+
+- **Credit Score:** 750+ (Excellent credit required)
+- **Down Payment:** 20% of purchase price
+- **Term Length:** 1-30 years
+- **Interest Rate:** Based on your credit score (same rates as vehicles)
+
+### Why do I need 750+ credit for buildings?
+
+Buildings are long-term infrastructure investments that significantly improve your farm's value and capability. Lenders require proven financial responsibility (Excellent credit) before financing major property improvements.
+
+**How to reach 750+ credit:**
+- Make 60+ on-time payments (5 years of perfect payment history)
+- Maintain a streak of 24+ consecutive on-time payments
+- No missed payments in recent history
+
+### How do I finance a building?
+
+1. Open the Construction menu (default: **P** key)
+2. Select any building/placeable
+3. Position the ghost and confirm placement (left-click)
+4. **NEW:** Finance dialog appears: "How do you want to pay?"
+5. Choose **Finance** or **Cash**
+6. Review terms and confirm
+7. Building is placed immediately!
+
+### What happens when I finance a building?
+
+**At Purchase:**
+- You pay the 20% down payment immediately
+- A loan is created for the remaining 80%
+- Building is placed and fully functional right away
+- Monthly payments begin next billing cycle
+
+**Example:**
+- Building cost: $50,000
+- Down payment (20%): $10,000 paid today
+- Financed amount: $40,000
+- Monthly payment: ~$850/month for 5 years
+
+### Can I lease buildings?
+
+No, buildings cannot be leased. Only **Cash** or **Finance** options are available for placeables. Leasing is only available for vehicles and equipment.
+
+### What if I can't afford the down payment?
+
+If you don't have enough money for the 20% down payment, the finance option won't be available. You'll need to save up cash or take out a general loan first (if you have collateral).
+
+### What happens if I sell a financed building?
+
+When you sell a financed building:
+1. Sale proceeds go to pay off the remaining loan balance
+2. Any remaining money after payoff goes to you
+3. The loan is removed from your Finance Manager
+4. You receive a notification showing the payoff amount
+
+**Example:**
+- Building worth: $45,000
+- Loan balance: $35,000
+- You receive: $10,000 ($45,000 - $35,000)
+
+### The finance dialog doesn't appear when I place a building. Why?
+
+Check these common causes:
+
+1. **Credit too low:** You need 750+ credit for building financing
+   - Check Finance Manager (Ctrl+F) → Credit Report tab
+   - If below 750, the dialog won't show and you'll see a notification explaining why
+
+2. **Can't afford down payment:** You need 20% upfront
+   - Example: $50,000 building requires $10,000 down payment
+   - If your balance is too low, finance option unavailable
+
+3. **Mod conflict:** Another mod might be interfering
+   - Check log.txt for errors mentioning "UsedPlus" or "BuyPlaceableData"
+   - Disable other shop/construction mods to test
+
+4. **Override disabled:** Check Settings
+   - Go to **ESC > Settings > UsedPlus**
+   - Ensure "Override Shop Buy/Lease" is enabled
+
+### Can I pay off a building loan early?
+
+Yes! Open Finance Manager (Ctrl+F), select the building loan, and use the **Pay Off Loan** button. You'll save on interest by paying off early.
+
+You can also increase monthly payments (2x, 3x, 5x multiplier) to pay down the principal faster and shorten the loan term.
 
 ## Used Marketplace
 
@@ -1206,7 +1310,7 @@ For in-game testing/debugging:
 
 **Good bug report example:**
 
-> **Version:** 2.9.5
+> **Version:** 2.10.0
 > **Issue:** Negotiation counter-offer shows $0
 > **Steps:**
 > 1. Request used vehicle search (National agent)
@@ -1258,4 +1362,4 @@ For in-game testing/debugging:
 
 ---
 
-**Last Updated:** 2026-01-27 for UsedPlus v2.9.5
+**Last Updated:** 2026-02-01 for UsedPlus v2.9.5

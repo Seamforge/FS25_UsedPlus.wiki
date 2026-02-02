@@ -41,6 +41,7 @@ This isn't "feature soup" - it's an **interconnected economic simulation** where
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="20" align="absmiddle"> [[Vehicle Financing]] - 1-15 year terms, credit-based rates
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lease.png" width="20" align="absmiddle"> [[Vehicle Leasing]] - Lower payments, balloon at end
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="20" align="absmiddle"> [[Land Financing]] - Up to 30 years for fields
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="20" align="absmiddle"> [[Building Financing]] - Finance sheds, silos, all placeables
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/search.png" width="20" align="absmiddle"> [[Used Marketplace]] - Agent-based buying and selling
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trade_in.png" width="20" align="absmiddle"> [[Trade-In System]] - 50-65% instant value
 
@@ -68,8 +69,8 @@ This isn't "feature soup" - it's an **interconnected economic simulation** where
 
 | Metric | Value |
 |--------|-------|
-| Lines of Code | ~65,000 |
-| Source Files | 113 Lua + 60 XML |
+| Lines of Code | ~80,000 |
+| Source Files | 118 Lua + 38 XML |
 | Custom Dialogs | 38 |
 | Network Events | 12 |
 | Languages | 27 fully translated |

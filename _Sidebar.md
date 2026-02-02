@@ -15,6 +15,7 @@
 - [[Vehicle Financing]]
 - [[Vehicle Leasing]]
 - [[Land Financing]]
+- [[Building Financing]]
 - [[Used Marketplace]]
 - [[Trade-In System]]
 

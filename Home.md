@@ -26,7 +26,7 @@ UsedPlus brings **real financial consequences** to Farming Simulator 25:
 - **Every vehicle is unique** - some are reliable workhorses, others are money-pit lemons
 - **Maintain equipment** or face malfunctions
 
-This isn't "feature soup" - it's an **interconnected economic simulation** where your decisions ripple across systems.
+Everything connects. Your financial choices cascade through credit scores, equipment reliability, and seller relationships.
 
 ---
 

@@ -21,7 +21,7 @@
 
 ---
 
-## How It Works
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/handshake.png" width="20" align="absmiddle"> How It Works
 
 1. Open Construction menu (P key)
 2. Select and position building
@@ -39,9 +39,9 @@
 
 ---
 
-## Requirements
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/collateral.png" width="20" align="absmiddle"> Requirements
 
-### Credit Score: 750+
+### <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/credit_score.png" width="18" align="absmiddle"> Credit Score: 750+
 
 Building financing requires **Excellent credit** (750-850 range).
 
@@ -52,7 +52,7 @@ Building financing requires **Excellent credit** (750-850 range).
 - 24+ consecutive payment streak
 - No missed payments in recent history
 
-### Down Payment: 20%
+### <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="18" align="absmiddle"> Down Payment: 20%
 
 All buildings require 20% down, regardless of credit score.
 
@@ -64,7 +64,7 @@ All buildings require 20% down, regardless of credit score.
 
 ---
 
-## Term Length & Rates
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/calendar.png" width="20" align="absmiddle"> Term Length & Rates
 
 **Term:** 1-30 years (longer than vehicles!)
 
@@ -78,7 +78,7 @@ Since buildings require 750+, you'll get excellent rates (3.5-4.5%).
 
 ---
 
-## Monthly Payments
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/loan_doc.png" width="20" align="absmiddle"> Monthly Payments
 
 ### Standard Payment
 - Covers principal + interest
@@ -90,7 +90,7 @@ Accelerate payoff with 2x, 3x, or 5x payments to save on interest.
 
 ---
 
-## Selling Financed Buildings
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/sale.png" width="20" align="absmiddle"> Selling Financed Buildings
 
 When you demolish a financed building:
 1. Demolition proceeds calculated (usually 80% of price)
@@ -116,7 +116,7 @@ When you demolish a financed building:
 
 ---
 
-## Tips & Strategy
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> Tips & Strategy
 
 ### When to Finance
 - Need building NOW but don't have full cash
@@ -137,7 +137,7 @@ When you demolish a financed building:
 
 ---
 
-## Troubleshooting
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_bad.png" width="20" align="absmiddle"> Troubleshooting
 
 ### Dialog Doesn't Appear
 
@@ -166,7 +166,7 @@ When you demolish a financed building:
 
 ---
 
-## FAQ
+## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/search.png" width="20" align="absmiddle"> FAQ
 
 **Q: Can I lease buildings?**
 A: No, only Cash or Finance. Leasing doesn't apply to permanent infrastructure.

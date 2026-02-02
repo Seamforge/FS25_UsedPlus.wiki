@@ -84,17 +84,26 @@ Press **Shift+F** to open the Finance Manager.
 **Start:** 650 (Fair)
 **Goal:** 750+ (Excellent)
 
+> **Credit builds SLOWLY but drops FAST** - The system was rebalanced in v2.9.6 to require long-term consistency. Excellent credit takes 5+ years of perfect payments to achieve.
+
 | Action | Credit Impact |
 |--------|---------------|
-| On-time payment | **+5 points** |
-| Pay off loan early | **+50 points** |
-| Miss a payment | **-25 points** |
-| Asset seized | **-100 points** |
+| On-time payment | **+2 points** (base) + streak bonus |
+| Pay off loan early | **+15 points** |
+| Late payment | **-15 points** |
+| Miss a payment | **-45 points** (3x worse than late) |
+| Vehicle repossessed | **-175 points** (devastating!) |
+| Loan defaulted | **-200 points** (catastrophic!) |
+
+**Recovery time after one missed payment:**
+- One miss = -45 points
+- Recovery at +2 per payment = **23 months** of perfect payments
 
 Better credit unlocks:
-- Lower interest rates
-- Longer loan terms
+- Lower interest rates (3.5% vs 12%)
+- Longer loan terms (up to 30 years)
 - Lower down payment requirements
+- Building financing (750+ required)
 
 ---
 

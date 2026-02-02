@@ -86,8 +86,8 @@ Common reasons:
 
 | Event | Credit Impact |
 |-------|---------------|
-| **Missed payment** | -25 points |
-| **Asset seized** (3 missed payments) | -100 points |
+| **Missed payment** | -45 points |
+| **Asset seized** (3 missed payments) | -175 points (vehicle) |
 | **High debt-to-asset ratio** | Ongoing penalty |
 
 **Tip:** Set payment reminders! Monthly payments happen automatically on the 1st of each month.
@@ -96,8 +96,8 @@ Common reasons:
 
 | Action | Credit Impact |
 |--------|---------------|
-| **Make on-time payments** | +5 points per payment |
-| **Pay off loan early** | +50 points |
+| **Make on-time payments** | +2 points per payment (base) |
+| **Pay off loan early** | +15 points |
 | **Reduce debt-to-asset ratio** | Gradual improvement |
 | **Avoid missed payments** | Prevent -25 penalty |
 
@@ -145,7 +145,7 @@ Yes, but with consequences:
 
 - **Skip payment option:** Available in Deal Details dialog (Payment Configuration)
 - **Negative amortization:** Your balance grows (interest is added to principal)
-- **Credit impact:** -25 points
+- **Credit impact:** -45 points
 - **Risk:** After 3 consecutive missed payments, the asset is seized and you lose an additional -100 points
 
 **Use carefully!** Skip is for emergencies, not regular practice.

@@ -432,11 +432,11 @@ Lease payments are treated the same as finance payments for credit scoring purpo
 
 | Action | Credit Impact | Notes |
 |--------|---------------|-------|
-| **On-Time Payment** | +5 points | Each monthly payment made on time |
-| **Missed Payment** | -25 points | Severe penalty per missed month |
-| **Early Buyout** | +50 points | Treated as "loan paid off early" |
+| **On-Time Payment** | +2 points | Each monthly payment made on time |
+| **Missed Payment** | -45 points | Severe penalty per missed month |
+| **Early Buyout** | +15 points | Treated as "loan paid off early" |
 | **Early Termination** | 0 points | Neutral (not a default) |
-| **Lease Default** | -100 points | 3+ missed payments = seizure |
+| **Lease Default** | -175 points | 3+ missed payments = seizure |
 
 ### Building Credit with Leases
 
@@ -454,7 +454,7 @@ Starting Credit:    650 (Fair)
 Lease Term:         3 years (36 months)
 Payment History:    36 on-time payments
 Credit Gain:        +180 points (36 × +5)
-Early Buyout Bonus: +50 points
+Early Buyout Bonus: +15 points
 ─────────────────────────────────────
 Ending Credit:      880 (Excellent)
 ```

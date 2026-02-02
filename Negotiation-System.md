@@ -189,7 +189,7 @@ After you submit your offer, the seller will respond with one of three outcomes:
 
 - Deal! You got the price you asked for
 - Proceed to purchase at your offered price
-- Credit score benefit (+5 points)
+- Credit score benefit (+2 points)
 - Negotiation savings tracked in statistics
 
 #### 2. Counter-Offer 🤝
@@ -293,7 +293,7 @@ Your Options:
 **Pros:**
 - Guaranteed savings vs. asking price
 - No cooldown, deal closes immediately
-- Builds credit score (+5 points)
+- Builds credit score (+2 points)
 
 **Cons:**
 - Less savings than your original offer

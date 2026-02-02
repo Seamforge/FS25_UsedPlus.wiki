@@ -277,11 +277,11 @@ Quick summary of options:
 
 | Payment Type | Description | Credit Impact |
 |--------------|-------------|---------------|
-| **Skip** | No payment, balance grows (negative amortization) | -25 points |
+| **Skip** | No payment, balance grows (negative amortization) | -45 points |
 | **Minimum** | Interest-only payment, balance unchanged | 0 points |
-| **Standard** | Original amortized payment | +5 points |
-| **1.5x Extra** | 50% extra reduces principal faster | +5 points |
-| **2x Extra** | Double payment for aggressive payoff | +5 points |
+| **Standard** | Original amortized payment | +2 points |
+| **1.5x Extra** | 50% extra reduces principal faster | +2 points |
+| **2x Extra** | Double payment for aggressive payoff | +2 points |
 | **Custom** | Set any amount ≥ minimum | Varies |
 
 ---
@@ -380,7 +380,7 @@ Every financial decision you make with vehicle financing impacts your credit sco
 
 | Action | Credit Impact | Notes |
 |--------|---------------|-------|
-| **On-Time Payment** | +5 points | Each month you pay on time |
+| **On-Time Payment** | +2 points | Each month you pay on time |
 | **Pay Off Loan Early** | +50 points | One-time bonus |
 | **Extra Payment** | +5 points | Same as standard payment |
 

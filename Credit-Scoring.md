@@ -26,14 +26,14 @@ New games start at **650 (Fair)**. You need to build from there.
 
 | Action | Impact |
 |--------|--------|
-| On-time payment | **+5 points** |
-| Pay off loan early | **+50 points** |
+| On-time payment | **+2 points** (base) + streak bonus |
+| Pay off loan early | **+15 points** |
 | Consistent history (5+ payments) | Gradual improvement |
 
 ### Tips for Building Credit
 1. **Start with a small loan** - Finance something cheap you can easily afford
-2. **Never skip payments** - Even if you can, the +5 per payment adds up
-3. **Pay off early when possible** - The +50 bonus is significant
+2. **Never skip payments** - Even if you can, steady +2/payment builds over time
+3. **Pay off early when possible** - The +15 bonus helps, but consistency matters more
 4. **Multiple small loans > one big loan** - More payment opportunities
 
 ---
@@ -42,16 +42,16 @@ New games start at **650 (Fair)**. You need to build from there.
 
 | Action | Impact |
 |--------|--------|
-| Miss a payment | **-25 points** |
-| Asset seized (repossession) | **-100 points** |
+| Miss a payment | **-45 points** (3x worse than late) |
+| Asset seized (repossession) | **-175 points** (vehicle) / **-200 points** (loan default) |
 | Multiple missed payments | Compounds quickly |
 
 ### The Death Spiral
-Miss one payment: -25 points
-Miss two payments: -50 points total
-Asset seized: -100 more points
+Miss one payment: -45 points
+Miss two payments: -90 points total
+Asset seized: -175 more points (vehicle)
 
-You can go from 700 (Good) to 525 (Very Poor) in a single bad month.
+Recovery takes 23+ months of perfect payments to undo ONE missed payment.
 
 ---
 

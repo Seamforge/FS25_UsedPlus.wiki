@@ -115,15 +115,15 @@ Common reasons:
 
 **Solution:** Build your credit score to 700+ to unlock longer terms, or choose a shorter term.
 
-### Why can't I get a 30-year land loan?
+### Why can't I get a 20-year land loan?
 
-**Credit gate:** Land financing also requires excellent credit for maximum terms:
+**Credit gate:** Land financing requires good credit for maximum terms:
 
 | Term Length | Minimum Credit Required |
 |-------------|-------------------------|
-| 1-10 years | Any credit (300+) |
-| 11-20 years | Fair credit (650+) |
-| 21-30 years | Excellent credit (750+) |
+| 5-10 years | Any credit (300+) |
+| 15 years | Fair credit (650+) |
+| 20 years | Good credit (700+) |
 
 ### Why does the shop require 25% down payment?
 
@@ -193,7 +193,7 @@ Building financing has stricter requirements than vehicle financing:
 
 - **Credit Score:** 750+ (Excellent credit required)
 - **Down Payment:** 20% of purchase price
-- **Term Length:** 1-30 years
+- **Term Length:** 1-20 years
 - **Interest Rate:** Based on your credit score (same rates as vehicles)
 
 ### Why do I need 750+ credit for buildings?

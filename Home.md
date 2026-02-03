@@ -20,7 +20,7 @@ UsedPlus brings **real financial consequences** to Farming Simulator 25:
 
 - **Finance vehicles** with credit checks and interest rates
 - **Finance buildings & placeables** - sheds, silos, production buildings
-- **Finance or lease land & fields** - up to 30-year terms
+- **Finance or lease land & fields** - up to 20-year terms
 - **Lease equipment** with balloon payments
 - **Search for used vehicles** through agent networks
 - **Negotiate prices** with sellers who have personalities
@@ -42,7 +42,7 @@ Everything connects. Your financial choices cascade through credit scores, equip
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/credit_score.png" width="20" align="absmiddle"> [[Credit Scoring]] - Your 300-850 score gates everything
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="20" align="absmiddle"> [[Vehicle Financing]] - 1-15 year terms, credit-based rates
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lease.png" width="20" align="absmiddle"> [[Vehicle Leasing]] - Lower payments, balloon at end
-- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="20" align="absmiddle"> [[Land Financing]] - Up to 30 years for fields
+- <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/cash.png" width="20" align="absmiddle"> [[Land Financing]] - Up to 20 years for fields
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/finance.png" width="20" align="absmiddle"> [[Building Financing]] - Finance sheds, silos, all placeables
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/search.png" width="20" align="absmiddle"> [[Used Marketplace]] - Agent-based buying and selling
 - <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/trade_in.png" width="20" align="absmiddle"> [[Trade-In System]] - 50-65% instant value

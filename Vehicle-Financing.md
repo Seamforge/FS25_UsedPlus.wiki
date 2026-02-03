@@ -115,7 +115,7 @@ Your credit score doesn't just affect your interest rate - it also **gates what 
 - **Down payment minimums** ensure you have capital investment: Banks want to see you have "skin in the game"
 - **Excellent credit unlocks 0% down**: This is the "gold standard" - banks trust you completely
 
-**Important:** Land financing can extend up to **30 years** with Excellent credit (see [Land Financing](Land-Financing.md) for details).
+**Important:** Land financing can extend up to **20 years** with Good credit (see [Land Financing](Land-Financing.md) for details).
 
 ### How Term Length Affects Your Deal
 
@@ -405,14 +405,14 @@ Every financial decision you make with vehicle financing impacts your credit sco
 
 **Result:** After 2 years of responsible financing, farmer goes from Fair (650) to Excellent (820), unlocking:
 - 15-year vehicle terms (vs 10-year max before)
-- 30-year land terms (vs denied before)
+- 20-year land terms (vs denied before)
 - Interest rate drops from 5.0% to 3.0% (saves thousands!)
 
 ### Credit Tier Benefits
 
 | Credit Rating | Score | Vehicle Term | Land Term | Interest Modifier | Loan Approval |
 |---------------|-------|--------------|-----------|------------------|---------------|
-| **Excellent** | 750+ | 15 years | **30 years** | -1.5% | Easy approval |
+| **Excellent** | 750+ | 15 years | **20 years** | -1.5% | Easy approval |
 | **Good** | 700-749 | **15 years** | 20 years | -0.5% | Approved |
 | **Fair** | 650-699 | 10 years | 15 years | +0.5% | Approved |
 | **Poor** | 600-649 | 5 years | 10 years | +1.5% | Conditional |

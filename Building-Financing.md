@@ -14,7 +14,7 @@
 
 - **Credit Required:** 750+ (Excellent credit)
 - **Down Payment:** 20% of purchase price (fixed)
-- **Term Length:** 1-30 years (your choice)
+- **Term Length:** 1-15 years (your choice)
 - **Interest Rate:** 3.5-4.5% (credit-based, same as vehicles)
 - **Leasing:** Not available (Cash or Finance only)
 - **Seizure Risk:** Yes (3 consecutive missed payments)
@@ -66,7 +66,7 @@ All buildings require 20% down, regardless of credit score.
 
 ## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/calendar.png" width="20" align="absmiddle"> Term Length & Rates
 
-**Term:** 1-30 years (longer than vehicles!)
+**Term:** 1-15 years (same as vehicles)
 
 **Interest Rates:** (same as vehicle financing)
 | Credit Score | APR |
@@ -112,7 +112,7 @@ When you demolish a financed building:
 | Credit Required | 300+ | **750+** |
 | Down Payment | 0-25% | **20% fixed** |
 | Leasing | Available | **Not available** |
-| Term Length | 1-15 years | **1-30 years** |
+| Term Length | 1-15 years | **1-15 years** |
 
 ---
 

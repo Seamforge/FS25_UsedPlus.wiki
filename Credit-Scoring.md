@@ -10,7 +10,7 @@ Your credit score (300-850) is the foundation of UsedPlus's financial system. It
 
 | Score | Rating | Interest Modifier | Max Vehicle Term | Max Land Term |
 |-------|--------|-------------------|------------------|---------------|
-| 750+ | **Excellent** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_good.png" width="16" align="absmiddle"> | -1.5% | 15 years | 30 years |
+| 750+ | **Excellent** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_good.png" width="16" align="absmiddle"> | -1.5% | 15 years | 20 years |
 | 700-749 | **Good** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_good.png" width="16" align="absmiddle"> | -0.5% | 15 years | 20 years |
 | 650-699 | **Fair** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_pending.png" width="16" align="absmiddle"> | +0.5% | 10 years | 15 years |
 | 600-649 | **Poor** <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/status_bad.png" width="16" align="absmiddle"> | +1.5% | 5 years | 10 years |
@@ -74,7 +74,7 @@ Recovery takes 23+ months of perfect payments to undo ONE missed payment.
 | Any (300+) | 5 years | 10 years |
 | Fair (650+) | 10 years | 15 years |
 | Good (700+) | 15 years | 20 years |
-| Excellent (750+) | 15 years | 30 years |
+| Excellent (750+) | 15 years | 20 years |
 
 ### Interest Rates
 

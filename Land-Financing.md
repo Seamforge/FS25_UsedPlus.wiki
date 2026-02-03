@@ -5,7 +5,7 @@
 </p>
 
 
-> **30-year terms. Lower rates. Expand your farm without draining cash.**
+> **20-year terms. Lower rates. Expand your farm without draining cash.**
 
 ## Table of Contents
 - [Overview](#overview)
@@ -24,7 +24,7 @@
 
 ### What Is Land Financing?
 
-Land financing allows you to purchase farmland over **1-30 years** with monthly payments, just like financing vehicles. Unlike vanilla FS25 where you must pay cash upfront, UsedPlus lets you build your farm incrementally.
+Land financing allows you to purchase farmland over **1-20 years** with monthly payments, just like financing vehicles. Unlike vanilla FS25 where you must pay cash upfront, UsedPlus lets you build your farm incrementally.
 
 ### Why Land Financing?
 
@@ -36,7 +36,7 @@ Land financing allows you to purchase farmland over **1-30 years** with monthly 
 
 **The New Way:**
 - Put down 10-35% (\$50,000-\$175,000)
-- Finance the rest over 30 years
+- Finance the rest over 20 years
 - Keep cash for equipment and operations
 - Expand strategically as revenue grows
 
@@ -50,7 +50,7 @@ Land financing allows you to purchase farmland over **1-30 years** with monthly 
 2. **Choose Financing** - Instead of buying outright, select "Finance"
 3. **Configure Loan**:
    - **Down Payment**: 10-35% (credit-dependent)
-   - **Term**: 1-30 years
+   - **Term**: 5, 10, 15, or 20 years
    - **Interest Rate**: 6-12% APY (credit-dependent)
 4. **Review & Approve** - See monthly payment before committing
 5. **Start Farming** - Field is yours immediately
@@ -63,7 +63,7 @@ Land financing allows you to purchase farmland over **1-30 years** with monthly 
 | 10 years | \$5,807 | \$196,840 |
 | 15 years | \$4,492 | \$308,560 |
 | 20 years | \$3,867 | \$428,080 |
-| 30 years | \$3,326 | \$697,360 |
+| 20 years | \$4,824 | \$657,760 |
 
 **Key Insight**: Longer terms mean lower monthly payments but MUCH higher total cost.
 

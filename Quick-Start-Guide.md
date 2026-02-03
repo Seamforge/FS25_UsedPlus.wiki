@@ -101,7 +101,7 @@ Press **Shift+F** to open the Finance Manager.
 
 Better credit unlocks:
 - Lower interest rates (3.5% vs 12%)
-- Longer loan terms (up to 30 years)
+- Longer loan terms (up to 20 years for land, 15 years for vehicles/buildings)
 - Lower down payment requirements
 - Building financing (750+ required)
 

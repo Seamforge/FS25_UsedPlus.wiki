@@ -6,7 +6,7 @@
 
 > **Stop playing with Monopoly money. Start making real financial decisions.**
 
-**v2.9.5** | FS25 | Multiplayer Ready | 27 Languages | 100% AI-Written
+**v2.10.1** | FS25 | Multiplayer Ready | 26 Languages | 100% AI-Written
 
 ---
 
@@ -71,12 +71,33 @@ Everything connects. Your financial choices cascade through credit scores, equip
 
 | Metric | Value |
 |--------|-------|
-| Lines of Code | ~80,000 |
-| Source Files | 118 Lua + 38 XML |
-| Custom Dialogs | 38 |
-| Network Events | 12 |
-| Languages | 27 fully translated |
-| Development | 3 months (AI-written) |
+| **Lines of Code** | **135,730** (60,285 Lua • 69,352 XML • 6,093 JS) |
+| **Total Files** | **389** (122 Lua • 72 XML • 22 JS tools • 53 textures • 35 icons) |
+| **Custom Dialogs** | **33** across 6 feature categories |
+| **Manager Classes** | **10** orchestrating game systems |
+| **Network Events** | **12** for multiplayer sync |
+| **Specializations** | **11** for maintenance systems |
+| **Utilities** | **13** shared logic modules |
+| **Translation Keys** | **1,954** keys in **26 languages** |
+| **Development** | **4 months** (Nov 2025 - Feb 2026) • 100% AI-written |
+
+<details>
+<summary><b>Detailed Architecture</b></summary>
+
+**Largest Components:**
+- ModCompatibility (1,711 lines) - Handles integration with other mods
+- UsedPlusMaintenance (1,221 lines) - Core maintenance system
+- FinanceManager (967 lines) - Finance deal orchestration
+- VehicleSaleManager (931 lines) - Marketplace system
+
+**Dialog Categories:**
+- Finance System (7) • Marketplace - Buying (8) • Marketplace - Selling (5)
+- Maintenance & Repair (6) • Service Truck (2) • Purchase System (3)
+
+**Tool Scripts:**
+- 17 development tools for building, validation, translation, and statistics
+
+</details>
 
 ---
 

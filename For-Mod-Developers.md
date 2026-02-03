@@ -32,7 +32,7 @@ UsedPlus provides a comprehensive financial and vehicle management system for FS
 - **Register external loans** with the Credit Bureau to affect player credit scores
 - **Subscribe to financial events** (payments, credit changes, malfunctions)
 - **Read vehicle condition** (fluids, reliability, active malfunctions)
-- **Leverage proven FS25 patterns** from a production codebase (83 Lua files, 30+ dialogs)
+- **Leverage proven FS25 patterns** from a production codebase (122 Lua files, 33 dialogs, 135k+ lines)
 
 ### What's Possible?
 

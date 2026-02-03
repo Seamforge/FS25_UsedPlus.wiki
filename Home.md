@@ -6,7 +6,7 @@
 
 > **Stop playing with Monopoly money. Start making real financial decisions.**
 
-**v2.10.1** | FS25 | Multiplayer Ready | 26 Languages | 100% AI-Written
+**v2.10.1** | FS25 | Multiplayer Ready | 25 Languages (24@100%) | 100% AI-Written
 
 ---
 
@@ -78,7 +78,7 @@ Everything connects. Your financial choices cascade through credit scores, equip
 | **Network Events** | **12** for multiplayer sync |
 | **Specializations** | **11** for maintenance systems |
 | **Utilities** | **13** shared logic modules |
-| **Translation Keys** | **1,954** keys in **26 languages** |
+| **Translation Keys** | **1,954** keys in **25 languages** (24 at 100%) |
 | **Development** | **4 months** (Nov 2025 - Feb 2026) • 100% AI-written |
 
 <details>

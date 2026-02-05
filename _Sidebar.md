@@ -7,6 +7,7 @@
 ### Getting Started
 - [[Installation]]
 - [[Quick Start Guide]]
+- **[[Gallery|📸 Screenshot Gallery]]**
 
 ---
 

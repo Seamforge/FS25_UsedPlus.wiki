@@ -102,6 +102,11 @@ Keep your equipment in top condition to maintain reliability and resale value.
 5. Finance the cost if needed
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/mechanical_repair.png" alt="Mechanical Repair" width="70%">
+  <br><em>Repair options - choose full or partial repair based on budget and vehicle condition</em>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/repaint_vehicle.png" alt="Repaint Service" width="70%">
   <br><em>Repaint options - full or partial repaint to restore appearance and value</em>
 </p>

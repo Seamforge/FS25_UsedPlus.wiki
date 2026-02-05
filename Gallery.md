@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/inspect.png" width="96">
 </p>
 
-> **Visual tour of UsedPlus features - 27 screenshots showcasing the complete financial system**
+> **Visual tour of UsedPlus features - 28 screenshots showcasing the complete financial system**
 
 ---
 
@@ -145,22 +145,32 @@
 <table>
 <tr>
 <td width="50%">
-<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/maintenance_report.png" alt="Maintenance Report">
-<p align="center"><strong>Service Summary</strong><br><sub>Detailed breakdown of repairs, parts replaced, and costs</sub></p>
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/mechanical_repair.png" alt="Mechanical Repair">
+<p align="center"><strong>Mechanical Repair</strong><br><sub>Choose full or partial repair based on budget and vehicle condition</sub></p>
 </td>
 <td width="50%">
-<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/repaint_vehicle.png" alt="Repaint Service">
-<p align="center"><strong>Repaint Options</strong><br><sub>Full or partial repaint to restore appearance and value</sub></p>
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/maintenance_report.png" alt="Maintenance Report">
+<p align="center"><strong>Service Summary</strong><br><sub>Detailed breakdown of repairs, parts replaced, and costs</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/repaint_vehicle.png" alt="Repaint Service">
+<p align="center"><strong>Repaint Options</strong><br><sub>Full or partial repaint to restore appearance and value</sub></p>
+</td>
+<td width="50%">
 <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/tire_service.png" alt="Tire Service">
 <p align="center"><strong>Tire Replacement</strong><br><sub>Per-wheel replacement with quality tiers affecting longevity</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%">
 <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner.png" alt="OBD Scanner">
 <p align="center"><strong>Field Diagnostics</strong><br><sub>OBD Scanner hand tool for on-the-go vehicle analysis</sub></p>
+</td>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner_service.png" alt="OBD Service Mode">
+<p align="center"><strong>System Selection</strong><br><sub>Diagnose engine, hydraulics, electrical, tires, or paint</sub></p>
 </td>
 </tr>
 <tr>

@@ -16,6 +16,11 @@ The Used Marketplace lets you buy and sell pre-owned vehicles through an agent n
 3. Press **U** or click **Search Used**
 4. Choose your agent tier
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/search_for_used_equipment.png" alt="Search Dialog" width="70%">
+  <br><em>Choose your agent tier and search duration</em>
+</p>
+
 ### Agent Tiers
 
 | Tier | Cost | Discount Range | Selection | Search Time |
@@ -25,6 +30,21 @@ The Used Marketplace lets you buy and sell pre-owned vehicles through an agent n
 | **National** | $5,000 | 20-35% | Large | Slower |
 
 Higher tiers cost more but find better deals and more options.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/saearch_initiated.png" alt="Search Initiated" width="70%">
+  <br><em>Search initiated - agent begins searching their network</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/search_details.png" alt="Search Details" width="70%">
+  <br><em>Track your active searches in the Finance Manager</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/used_vehicle_found.png" alt="Vehicle Found" width="70%">
+  <br><em>Browse found vehicles with condition and pricing details</em>
+</p>
 
 ### Inspecting Vehicles
 
@@ -37,6 +57,11 @@ Before buying, you should **inspect** the vehicle to learn about its condition:
 | **Comprehensive** | $4,000 + 5% | 12 hours | Everything + DNA hint |
 
 The **Comprehensive** inspection reveals the mechanic's quote about the vehicle's [[DNA|Vehicle DNA]], which tells you if it's a lemon or a workhorse.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/inspection_report.png" alt="Inspection Report" width="80%">
+  <br><em>Comprehensive inspection showing reliability, tire wear, paint condition, and mechanic's whisper</em>
+</p>
 
 ### Negotiating Price
 
@@ -92,6 +117,11 @@ Once price is agreed:
 2. Click on your vehicle
 3. Select **Sell Vehicle**
 4. Choose agent tier and price tier:
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/sell_vehicle.png" alt="Sell Vehicle Dialog" width="70%">
+  <br><em>List your vehicle for sale - choose agent reach and pricing strategy</em>
+</p>
 
 | Price Tier | Time to Sell | Price Range |
 |------------|--------------|-------------|

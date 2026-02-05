@@ -32,6 +32,11 @@
 
 Your monthly payment will be deducted automatically.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/purchase_vehicle_finance.png" alt="Purchase Dialog - Finance Mode" width="80%">
+  <br><em>Unified Purchase Dialog showing Finance options with trade-in capability</em>
+</p>
+
 ### Option 2: Lease (Lower monthly payments)
 
 1. Same as above, but choose **Lease** mode
@@ -49,6 +54,11 @@ Your monthly payment will be deducted automatically.
 4. **Inspect** the vehicle to check quality
 5. **Negotiate** the price
 6. Purchase with Cash, Finance, or Lease
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/search_for_used_equipment.png" alt="Search for Used Equipment" width="70%">
+  <br><em>Agent selection - higher tiers find better deals but cost more upfront</em>
+</p>
 
 ---
 
@@ -79,12 +89,43 @@ Press **Shift+F** to open the Finance Manager.
 
 ---
 
+## Repairing & Repainting Vehicles
+
+Keep your equipment in top condition to maintain reliability and resale value.
+
+### How to Repair/Repaint
+
+1. **Open the Map**
+2. **Click on your vehicle**
+3. **Select "Repair" or "Repaint"**
+4. Choose full or partial service
+5. Finance the cost if needed
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/repaint_vehicle.png" alt="Repaint Service" width="70%">
+  <br><em>Repaint options - full or partial repaint to restore appearance and value</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/maintenance_report.png" alt="Maintenance Report" width="70%">
+  <br><em>Service summary showing detailed breakdown of repairs, parts replaced, and costs</em>
+</p>
+
+**Pro Tip:** Regular maintenance prevents costly [[Malfunctions|malfunctions]] and maintains [[Vehicle-DNA|DNA]] performance potential.
+
+---
+
 ## Building Credit
 
 **Start:** 650 (Fair)
 **Goal:** 750+ (Excellent)
 
 > **Credit builds SLOWLY but drops FAST** - The system was rebalanced in v2.9.6 to require long-term consistency. Excellent credit takes 5+ years of perfect payments to achieve.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/credit_report.png" alt="Credit Report" width="70%">
+  <br><em>Your credit report shows score, tier, and complete payment history</em>
+</p>
 
 | Action | Credit Impact |
 |--------|---------------|

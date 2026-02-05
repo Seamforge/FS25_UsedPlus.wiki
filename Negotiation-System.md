@@ -47,6 +47,11 @@ When you find a used vehicle through an agent and complete the inspection, you c
 3. Pay for an inspection → See vehicle condition and reliability
 4. Click **"Make Offer"** → Negotiation begins
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/used_vehicle_make_an_offer.png" alt="Make an Offer" width="80%">
+  <br><em>The negotiation dialog showing offer percentages and mechanic's whisper about seller personality</em>
+</p>
+
 ---
 
 ## <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/agent.png" width="32" align="absmiddle"> Seller Personalities
@@ -192,6 +197,11 @@ After you submit your offer, the seller will respond with one of three outcomes:
 - Credit score benefit (+2 points)
 - Negotiation savings tracked in statistics
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/used_vehicle_offer_accepted.png" alt="Offer Accepted" width="70%">
+  <br><em>Success! Seller accepts your offer - proceed to purchase</em>
+</p>
+
 #### 2. Counter-Offer 🤝
 
 **Your offer is below acceptance but within counter range (usually within 5-10% of threshold).**
@@ -273,6 +283,11 @@ When the seller counters, they typically:
 1. **Split the Difference** - Counter at roughly the midpoint between your offer and their threshold
 2. **Show Final Price** - Display the counter-offer amount
 3. **Give You Three Options** - Accept, Stand Firm, or Walk Away
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/used_vehicle_counter_offer.png" alt="Counter Offer" width="70%">
+  <br><em>Seller counters your offer - accept, stand firm, or walk away</em>
+</p>
 
 ### Counter-Offer Example
 

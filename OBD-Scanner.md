@@ -26,6 +26,16 @@ The **OBD Scanner** is a hand-held diagnostic tool that lets you identify and re
 5. **Diagnose** - Select suspected cause from symptoms
 6. **Repair** - Apply field fix (consumes scanner)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner.png" alt="OBD Scanner Tool" width="70%">
+  <br><em>The OBD Scanner hand tool - portable field diagnostics</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner_service.png" alt="OBD System Selection" width="70%">
+  <br><em>Select which system to diagnose: engine, hydraulics, electrical, tires, or paint</em>
+</p>
+
 ### The 80% Cap
 
 OBD Scanner repairs **restore reliability to maximum 80%**:
@@ -51,8 +61,18 @@ OBD Scanner presents **symptoms** (what you observe):
 
 You must **select the root cause**:
 - ✅ Correct diagnosis → 80% repair
-- ⚠️ Close diagnosis → 60% repair  
+- ⚠️ Close diagnosis → 60% repair
 - ❌ Wrong diagnosis → 30% repair (waste scanner)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner_service_engine.png" alt="Engine Diagnostics" width="70%">
+  <br><em>Engine system scan showing reliability, temperature, and Real Vehicle Breakdowns integration</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/obd_scanner_service_result.png" alt="Diagnostic Results" width="70%">
+  <br><em>Comprehensive health report with actionable recommendations</em>
+</p>
 
 ### Difficulty Levels
 

@@ -88,6 +88,11 @@ With integration, [[OBD-Scanner]] adds tire service:
 
 Not replacements - just enough to finish work.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/tire_service.png" alt="Tire Service Dialog" width="70%">
+  <br><em>Tire replacement dialog showing per-wheel condition and quality options</em>
+</p>
+
 ---
 
 ## Economic Impact

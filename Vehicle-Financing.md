@@ -79,6 +79,16 @@ Vehicle Financing in UsedPlus replaces the vanilla "buy or lease" dichotomy with
 7. **Click "Confirm"** to complete the purchase
 8. **Vehicle is yours immediately** - drive it off the lot!
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/take_out_a_loan.png" alt="Take Out a Loan Dialog" width="80%">
+  <br><em>Finance tab showing loan configuration with down payment, term selection, and monthly payment calculation</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/loan_approved.png" alt="Loan Approved Confirmation" width="70%">
+  <br><em>Loan approval confirmation with deal summary and next steps</em>
+</p>
+
 ### Hotkeys
 
 - **U** - Open Used Search dialog (from shop)
@@ -268,6 +278,16 @@ You can view your **full amortization schedule** in the Finance Manager:
 2. Click any finance deal
 3. Click "View Details"
 4. See month-by-month breakdown
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/finance_details.png" alt="Finance Deal Details" width="80%">
+  <br><em>Detailed finance deal view showing loan terms, interest rate, and payment configuration options</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/payment_history.png" alt="Payment History & Amortization" width="80%">
+  <br><em>Complete amortization schedule showing monthly breakdown of principal vs interest payments</em>
+</p>
 
 ### Payment Configuration Options
 

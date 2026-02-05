@@ -6,7 +6,7 @@
 
 > **Stop playing with Monopoly money. Start making real financial decisions.**
 
-**v2.10.1** | FS25 | Multiplayer Ready | 25 Languages (24@100%) | 100% AI-Written
+**v2.11.0** | FS25 | Multiplayer Ready | 25 Languages | 100% AI-Written
 
 ---
 
@@ -29,6 +29,11 @@ UsedPlus brings **real financial consequences** to Farming Simulator 25:
 - **Maintain equipment** or face malfunctions
 
 Everything connects. Your financial choices cascade through credit scores, equipment reliability, and seller relationships.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/used_plus_finances.png" alt="Finance Manager Dashboard" width="90%">
+  <br><em>Finance Manager Dashboard - Your central hub for all deals, credit, and payments</em>
+</p>
 
 ---
 
@@ -78,7 +83,7 @@ Everything connects. Your financial choices cascade through credit scores, equip
 | **Network Events** | **12** for multiplayer sync |
 | **Specializations** | **11** for maintenance systems |
 | **Utilities** | **13** shared logic modules |
-| **Translation Keys** | **1,954** keys in **25 languages** (24 at 100%) |
+| **Translation Keys** | **1,954** keys in **25 languages** |
 | **Development** | **4 months** (Nov 2025 - Feb 2026) • 100% AI-written |
 
 <details>

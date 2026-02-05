@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/inspect.png" width="96">
 </p>
 
-> **Visual tour of UsedPlus features - 23 screenshots showcasing the complete financial system**
+> **Visual tour of UsedPlus features - 27 screenshots showcasing the complete financial system**
 
 ---
 
@@ -39,6 +39,37 @@
 <td width="50%">
 <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/take_out_a_loan.png" alt="Take Out a Loan">
 <p align="center"><strong>Cash Loan Application</strong><br><sub>Borrow against your equipment and property value</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/purhcase_vehicle_lease.png" alt="Vehicle Lease">
+<p align="center"><strong>Vehicle Lease</strong><br><sub>Lower monthly payments with balloon payment at end of term</sub></p>
+</td>
+<td width="50%">
+</td>
+</tr>
+</table>
+
+---
+
+## Land & Field Financing
+
+<table>
+<tr>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_options.png" alt="Farmland Purchase Options">
+<p align="center"><strong>Land Purchase Options</strong><br><sub>Choose between cash, finance, or lease for farmland acquisition</sub></p>
+</td>
+<td width="50%">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_finance.png" alt="Farmland Finance">
+<p align="center"><strong>Farmland Financing</strong><br><sub>Finance land over 1-20 years with credit-based rates</sub></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_lease.png" alt="Farmland Lease" width="48%">
+<p align="center"><strong>Farmland Leasing</strong><br><sub>Lease farmland with lower monthly payments and balloon option</sub></p>
 </td>
 </tr>
 </table>
@@ -157,6 +188,8 @@
 For screenshots in context with detailed explanations, see the feature pages:
 
 - **[Vehicle Financing](Vehicle-Financing.md)** - Loan configuration, payment history, amortization
+- **[Vehicle Leasing](Vehicle-Leasing.md)** - Lease terms, balloon payments, and buyout options
+- **[Land Financing](Land-Financing.md)** - Farmland purchase, finance, and lease options
 - **[Used Marketplace](Used-Marketplace.md)** - Complete buying and selling workflow
 - **[Negotiation System](Negotiation-System.md)** - Offer, counter-offer, and acceptance
 - **[OBD Scanner](OBD-Scanner.md)** - Diagnostic workflow with RVB integration

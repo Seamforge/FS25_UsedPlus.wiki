@@ -55,6 +55,21 @@ Land financing allows you to purchase farmland over **1-20 years** with monthly 
 4. **Review & Approve** - See monthly payment before committing
 5. **Start Farming** - Field is yours immediately
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_options.png" alt="Farmland Purchase Options" width="70%">
+  <br><em>Choose between cash, finance, or lease when purchasing farmland</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_finance.png" alt="Farmland Finance Configuration" width="80%">
+  <br><em>Configure down payment and term for land financing - up to 20 years available</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/farmland_purchase_lease.png" alt="Farmland Lease Configuration" width="80%">
+  <br><em>Lease farmland with lower monthly payments and balloon payment at end of term</em>
+</p>
+
 ### Payment Structure
 
 | Term | Monthly Payment (on \$500k field, 7% rate) | Total Interest Paid |

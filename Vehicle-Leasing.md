@@ -77,6 +77,11 @@ Think of it like renting with an option to buy.
    - Marked as "LEASED" in Finance Manager
    - Monthly payments begin automatically
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/purhcase_vehicle_lease.png" alt="Vehicle Lease Configuration" width="80%">
+  <br><em>Lease configuration showing lower monthly payments with balloon payment at end of term</em>
+</p>
+
 ### Access From Finance Manager
 
 You can also view all active leases in the **Finance Manager** (Shift+F or ESC Menu):

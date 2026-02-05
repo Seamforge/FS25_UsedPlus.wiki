@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/inspect.png" width="96">
 </p>
 
-> **Visual tour of UsedPlus features - 28 screenshots showcasing the complete financial system**
+> **Visual tour of UsedPlus features - 29 screenshots showcasing the complete financial system**
 
 ---
 
@@ -134,6 +134,12 @@
 <td width="50%">
 <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/sell_vehicle.png" alt="Sell Vehicle">
 <p align="center"><strong>List for Sale</strong><br><sub>Choose agent tier and price strategy to attract buyers</sub></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/buyer_found.png" alt="Buyer Found" width="48%">
+<p align="center"><strong>Buyer Offer</strong><br><sub>Receive and review offers from interested buyers</sub></p>
 </td>
 </tr>
 </table>

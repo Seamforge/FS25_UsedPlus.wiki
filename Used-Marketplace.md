@@ -137,6 +137,11 @@ Buyers will make offers over time:
 3. Review offer details
 4. **Accept**, **Decline**, or **Counter**
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/screenshots/buyer_found.png" alt="Buyer Found Offer" width="70%">
+  <br><em>Buyer offer notification - review the offer and choose to accept, decline, or counter</em>
+</p>
+
 ### Trade-In Instead
 
 Instead of selling separately, you can **trade in** at purchase:

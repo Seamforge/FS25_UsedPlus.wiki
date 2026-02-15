@@ -6,7 +6,7 @@
 
 > **Stop playing with Monopoly money. Start making real financial decisions.**
 
-**v2.11.0** | FS25 | Multiplayer Ready | 25 Languages | 100% AI-Written
+**v2.13.1** | FS25 | Multiplayer Ready | 25 Languages | 100% AI-Written
 
 ---
 

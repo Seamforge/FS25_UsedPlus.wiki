@@ -5,8 +5,8 @@
 </p>
 
 
-**Version:** 2.10.1
-**Last Updated:** 2026-02-02
+**Version:** 2.13.1
+**Last Updated:** 2026-02-15
 
 ---
 
@@ -1310,7 +1310,7 @@ For in-game testing/debugging:
 
 **Good bug report example:**
 
-> **Version:** 2.10.1
+> **Version:** 2.13.1
 > **Issue:** Negotiation counter-offer shows $0
 > **Steps:**
 > 1. Request used vehicle search (National agent)

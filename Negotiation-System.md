@@ -5,8 +5,8 @@
 </p>
 
 
-**Version:** 2.6.0+
-**Last Updated:** 2026-01-27
+**Version:** 2.14.2
+**Last Updated:** 2026-02-18
 
 ---
 

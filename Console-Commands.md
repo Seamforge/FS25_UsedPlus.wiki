@@ -355,4 +355,4 @@ upPayoffAll                # Emergency recovery
 
 ---
 
-**Last Updated:** Version 2.9.5 (January 2026)
+**Last Updated:** Version 2.14.2 (February 2026)

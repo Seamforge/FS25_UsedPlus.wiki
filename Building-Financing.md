@@ -191,4 +191,4 @@ A: Yes, as long as you maintain 750+ credit and can afford payments.
 
 ---
 
-**Last Updated:** 2026-02-02 for UsedPlus v2.10.1
+**Last Updated:** 2026-02-18 for UsedPlus v2.14.2

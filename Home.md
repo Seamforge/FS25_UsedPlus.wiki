@@ -6,11 +6,11 @@
 
 > **Stop playing with Monopoly money. Start making real financial decisions.**
 
-**v2.13.1** | FS25 | Multiplayer Ready | 25 Languages | 100% AI-Written
+**v2.15.0** | FS25 | Multiplayer Ready | 26 Languages | 100% AI-Written | [**📥 Download Latest Release**](https://github.com/XelaNull/FS25_UsedPlus/releases)
 
 ---
 
-> **STATUS: Mostly Playable** — Core features fully functional. Malfunctions and Service Truck still WIP.
+> **STATUS: Development Preview** — Core features fully functional. Malfunctions and Service Truck still WIP.
 
 ---
 
@@ -76,15 +76,15 @@ Everything connects. Your financial choices cascade through credit scores, equip
 
 | Metric | Value |
 |--------|-------|
-| **Lines of Code** | **135,730** (60,285 Lua • 69,352 XML • 6,093 JS) |
-| **Total Files** | **389** (122 Lua • 72 XML • 22 JS tools • 53 textures • 35 icons) |
-| **Custom Dialogs** | **33** across 6 feature categories |
+| **Lines of Code** | **139,779** (63,430 Lua • 71,749 XML • 4,600 JS) |
+| **Total Files** | **350** (126 Lua • 75 XML • 50 icons • 59 textures • 10 3D models) |
+| **Custom Dialogs** | **39** across 6 feature categories |
 | **Manager Classes** | **10** orchestrating game systems |
-| **Network Events** | **12** for multiplayer sync |
+| **Network Events** | **13** for multiplayer sync |
 | **Specializations** | **11** for maintenance systems |
 | **Utilities** | **13** shared logic modules |
-| **Translation Keys** | **1,954** keys in **25 languages** |
-| **Development** | **4 months** (Nov 2025 - Feb 2026) • 100% AI-written |
+| **Translation Keys** | **1,998** keys in **26 languages** |
+| **Development** | **5 months** (Nov 2025 - present) • 100% AI-written |
 
 <details>
 <summary><b>Detailed Architecture</b></summary>

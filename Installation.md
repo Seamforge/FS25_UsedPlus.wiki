@@ -2,12 +2,11 @@
 
 ## Download
 
-Download the latest release from:
-- [GitHub Releases](https://github.com/XelaNull/FS25_UsedPlus/releases)
+> **📥 [Download the latest release from GitHub Releases](https://github.com/XelaNull/FS25_UsedPlus/releases)**
 
 ## Install
 
-1. Download `FS25_UsedPlus.zip`
+1. Download `FS25_UsedPlus.zip` from the [Releases page](https://github.com/XelaNull/FS25_UsedPlus/releases)
 2. Place the ZIP file (do not extract!) in your mods folder:
    - **Windows:** `Documents\My Games\FarmingSimulator2025\mods\`
    - **macOS:** `~/Library/Application Support/FarmingSimulator2025/mods/`

@@ -47,6 +47,7 @@
 ---
 
 ### Links
+- [📥 Releases](https://github.com/XelaNull/FS25_UsedPlus/releases)
 - [GitHub](https://github.com/XelaNull/FS25_UsedPlus)
 - [Issues](https://github.com/XelaNull/FS25_UsedPlus/issues)
 - [Changelog](https://github.com/XelaNull/FS25_UsedPlus/blob/master/CHANGELOG.md)

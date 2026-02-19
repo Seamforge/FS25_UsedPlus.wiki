@@ -1,6 +1,6 @@
 # For Mod Developers: FS25_UsedPlus Integration Guide
 
-**Version:** 2.14.2 | **API Version:** 1.0.0
+**Version:** 2.15.0 | **API Version:** 1.0.0
 
 Welcome to the UsedPlus developer integration guide. This document shows you how to integrate your mod with UsedPlus's finance, credit, and vehicle systems.
 
@@ -1911,7 +1911,7 @@ See [COMPATIBILITY.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/COMPA
 
 **Last Updated:** 2026-02-18
 **API Version:** 1.0.0
-**Mod Version:** 2.14.2
+**Mod Version:** 2.15.0
 
 ---
 

@@ -5,7 +5,7 @@
 </p>
 
 
-**Version:** 2.14.2
+**Version:** 2.15.0
 **Last Updated:** 2026-02-18
 
 ---

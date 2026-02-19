@@ -5,7 +5,7 @@
 </p>
 
 
-**Version:** 2.14.2
+**Version:** 2.15.0
 **Last Updated:** 2026-02-18
 
 ---
@@ -1362,4 +1362,4 @@ For in-game testing/debugging:
 
 ---
 
-**Last Updated:** 2026-02-18 for UsedPlus v2.14.2
+**Last Updated:** 2026-02-19 for UsedPlus v2.15.0

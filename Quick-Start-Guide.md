@@ -9,7 +9,7 @@
 
 | Action | Control |
 |--------|---------|
-| **Finance Manager** | **Shift+F** anywhere |
+| **Finance Manager** | **Esc** → Finance Manager |
 | **Search Used Vehicles** | **U** in shop |
 | **Repair/Repaint Vehicle** | Click owned vehicle on map |
 | **Buy/Lease Land** | Click unowned field on map |
@@ -64,7 +64,7 @@ Your monthly payment will be deducted automatically.
 
 ## Managing Your Finances
 
-Press **Shift+F** to open the Finance Manager.
+Press **Esc** and select **Finance Manager** to open it.
 
 ### Finances Tab
 - View all active loans and leases

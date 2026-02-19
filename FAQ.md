@@ -162,7 +162,7 @@ Yes, but with consequences:
 
 ### How do I pay off a loan early?
 
-1. Open **Finance Manager** (ESC Menu or Shift+F)
+1. Open **Finance Manager** (press **Esc** → Finance Manager)
 2. Select the deal from the list
 3. Click **"View Details"**
 4. Click **"Pay Off Early"**
@@ -469,7 +469,7 @@ Example:
 
 **Yes!**
 
-1. Open **Finance Manager** (Shift+F)
+1. Open **Finance Manager** (press **Esc** → Finance Manager)
 2. Go to **"Active Sales"** tab
 3. Select the listing
 4. Click **"Cancel Listing"**

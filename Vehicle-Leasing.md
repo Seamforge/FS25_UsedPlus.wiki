@@ -84,7 +84,7 @@ Think of it like renting with an option to buy.
 
 ### Access From Finance Manager
 
-You can also view all active leases in the **Finance Manager** (Shift+F or ESC Menu):
+You can also view all active leases in the **Finance Manager** (press **Esc** → Finance Manager):
 
 - Shows monthly payment, remaining term, balloon amount
 - Make early payments
@@ -289,7 +289,7 @@ You can return a leased vehicle before the term ends, but it comes with penaltie
 
 ### Early Termination Process
 
-1. **Open Finance Manager** (Shift+F)
+1. **Open Finance Manager** (press **Esc** → Finance Manager)
 2. **Select Leased Vehicle**
 3. **Click "Terminate Lease"**
 4. **Damage Assessment**

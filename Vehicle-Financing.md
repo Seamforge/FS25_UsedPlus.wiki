@@ -92,7 +92,7 @@ Vehicle Financing in UsedPlus replaces the vanilla "buy or lease" dichotomy with
 ### Hotkeys
 
 - **U** - Open Used Search dialog (from shop)
-- **Shift+F** - Open Finance Manager (anywhere)
+- **Esc** → Finance Manager - Open Finance Manager (anywhere)
 
 ---
 
@@ -274,7 +274,7 @@ Every monthly payment is split between **interest** (what the bank charges you) 
 ### Amortization Schedule
 
 You can view your **full amortization schedule** in the Finance Manager:
-1. Open Finance Manager (Shift+F or ESC menu)
+1. Open Finance Manager (press **Esc** → Finance Manager)
 2. Click any finance deal
 3. Click "View Details"
 4. See month-by-month breakdown
@@ -319,7 +319,7 @@ Unlike some real-world loans with prepayment penalties, UsedPlus financing has *
 
 ### How to Pay Off Early
 
-1. Open **Finance Manager** (Shift+F or ESC menu)
+1. Open **Finance Manager** (press **Esc** → Finance Manager)
 2. Click the finance deal you want to pay off
 3. Click **"Pay Early"** button
 4. Select **"Pay Off Loan"** option

@@ -90,9 +90,9 @@ Base rate varies by economic conditions. Your credit modifier is added:
 
 ## Viewing Your Credit
 
-<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> **Tip:** Press **Shift+F** to open Finance Manager
+<img src="https://raw.githubusercontent.com/XelaNull/FS25_UsedPlus/master/gui/icons/lightbulb.png" width="20" align="absmiddle"> **Tip:** Press **Esc** and select **Finance Manager**
 
-1. Press **Shift+F** to open Finance Manager
+1. Press **Esc** → select **Finance Manager**
 2. Go to **Credit Report** tab
 3. See your score, rating, and detailed breakdown
 

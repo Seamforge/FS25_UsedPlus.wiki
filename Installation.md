@@ -16,7 +16,7 @@
 ## Verify Installation
 
 After loading a savegame:
-1. Press **Shift+F** to open Finance Manager
+1. Press **Esc** → select **Finance Manager**
 2. If the dialog opens, installation was successful!
 
 ## Companion Mods (Optional)

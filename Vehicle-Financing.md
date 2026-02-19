@@ -291,7 +291,7 @@ You can view your **full amortization schedule** in the Finance Manager:
 
 ### Payment Configuration Options
 
-UsedPlus allows you to **customize your payment amount** for each loan independently. See [Payment Configuration](Payment-Configuration.md) for full details.
+UsedPlus allows you to **customize your payment amount** for each loan independently. See [Payment Configuration](#payment-configuration-options) for full details.
 
 Quick summary of options:
 
@@ -365,7 +365,7 @@ When you finance a vehicle, **you own it immediately**. This is fundamentally di
 - **Sell It** - Loan balance must be paid from sale proceeds, you keep the rest
 - **Trade It In** - Trade-in value applied toward new purchase, loan paid off
 - **Modify It** - Paint, tires, attachments - it's yours
-- **Repair It** - Finance repairs if needed (see [Partial Repair](Partial-Repair.md))
+- **Repair It** - Finance repairs if needed (see [FAQ - Repairs](FAQ#how-do-i-repair-a-vehicle))
 - **Let It Sit** - No usage requirements, payments continue regardless
 
 ### Selling a Financed Vehicle
@@ -656,12 +656,12 @@ Choose **Lease** when:
 ## Related Topics
 
 - [Credit Scoring](Credit-Scoring.md) - Full credit system explanation
-- [Leasing](Leasing.md) - Vehicle leasing with balloon payments
+- [Vehicle Leasing](Vehicle-Leasing.md) - Vehicle leasing with balloon payments
 - [Land Financing](Land-Financing.md) - Finance farmland purchases
-- [Payment Configuration](Payment-Configuration.md) - Customize payment amounts
-- [Early Payoff](Early-Payoff.md) - Interest savings and credit bonuses
-- [Trade-In System](Trade-In.md) - Trade old equipment toward new purchases
-- [Finance Manager](Finance-Manager.md) - Manage all your financial deals
+- [Payment Configuration](#payment-configuration-options) - Customize payment amounts
+- [Early Payoff](#early-payoff) - Interest savings and credit bonuses
+- [Trade-In System](Trade-In-System.md) - Trade old equipment toward new purchases
+- [Quick Start Guide](Quick-Start-Guide.md) - Getting started with the Finance Manager
 
 ---
 

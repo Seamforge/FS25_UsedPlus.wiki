@@ -16,13 +16,13 @@
 2. [Credit & Financing](#credit--financing)
 3. [Building & Placeable Financing](#building--placeable-financing)
 4. [Used Marketplace](#used-marketplace)
-5. [Selling 4. [Selling & Trading] Trading](#selling--trading)
+5. [Selling & Trading](#selling--trading)
 6. [Negotiation](#negotiation)
-7. [Maintenance 6. [Maintenance & Repairs] Repairs](#maintenance--repairs)
+7. [Maintenance & Repairs](#maintenance--repairs)
 8. [OBD Scanner & Field Service Kit](#obd-scanner--field-service-kit)
 9. [Service Truck](#service-truck)
 10. [Multiplayer](#multiplayer)
-11. [Compatibility 10. [Compatibility & Conflicts] Conflicts](#compatibility--conflicts)
+11. [Compatibility & Conflicts](#compatibility--conflicts)
 12. [Troubleshooting](#troubleshooting)
 
 ---

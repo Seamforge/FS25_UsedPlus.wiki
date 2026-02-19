@@ -583,7 +583,7 @@ Seller personality is **directly tied** to the vehicle's hidden DNA quality:
 
 **What This Means:** Desperate sellers often have vehicles with hidden problems. Immovable sellers often have premium equipment worth the asking price. The negotiation system is revealing information about vehicle quality through seller behavior.
 
-See **[Vehicle DNA Wiki](WIKI_DNA.md)** for complete details.
+See **[Vehicle DNA](Vehicle-DNA.md)** for complete details.
 
 ### Inspection System
 
@@ -595,7 +595,7 @@ Before negotiating, you should **always request an inspection** to see:
 - RVB part status (if installed)
 - UYT tire condition (if installed)
 
-Inspection costs are small compared to buying a lemon. See **[Inspection Wiki](WIKI_INSPECTION.md)** for details.
+Inspection costs are small compared to buying a lemon. See the **[FAQ - Inspections](FAQ#can-i-inspect-a-used-vehicle-before-buying)** for details.
 
 ### Statistics Tracking
 

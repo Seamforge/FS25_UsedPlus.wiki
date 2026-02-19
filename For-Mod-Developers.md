@@ -1348,7 +1348,7 @@ end
 
 UsedPlus is built using battle-tested patterns from 83 Lua files and 30+ custom dialogs. Below are the most important patterns for mod developers.
 
-For complete documentation, see the [FS25 AI Coding Reference](../FS25_AI_Coding_Reference/README.md).
+For complete documentation, see the [FS25 AI Coding Reference](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/README.md).
 
 ### Network Events (Multiplayer Sync)
 
@@ -1408,7 +1408,7 @@ function MyActionEvent:run(connection)
 end
 ```
 
-**Reference:** [patterns/events.md](../FS25_AI_Coding_Reference/patterns/events.md)
+**Reference:** [patterns/events.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/events.md)
 
 ---
 
@@ -1476,7 +1476,7 @@ function MyMod:deleteMap()
 end
 ```
 
-**Reference:** [patterns/managers.md](../FS25_AI_Coding_Reference/patterns/managers.md)
+**Reference:** [patterns/managers.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/managers.md)
 
 ---
 
@@ -1570,7 +1570,7 @@ function MyDialog.show(message, callback)
 end
 ```
 
-**Reference:** [patterns/gui-dialogs.md](../FS25_AI_Coding_Reference/patterns/gui-dialogs.md)
+**Reference:** [patterns/gui-dialogs.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/gui-dialogs.md)
 
 ---
 
@@ -1626,7 +1626,7 @@ end
 Farm.loadFromXMLFile = Utils.overwrittenFunction(Farm.loadFromXMLFile, FarmExtension.loadFromXMLFile)
 ```
 
-**Reference:** [patterns/save-load.md](../FS25_AI_Coding_Reference/patterns/save-load.md)
+**Reference:** [patterns/save-load.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/save-load.md)
 
 ---
 
@@ -1665,7 +1665,7 @@ BuyVehicleData.readStream = Utils.appendedFunction(
 )
 ```
 
-**Reference:** [patterns/extensions.md](../FS25_AI_Coding_Reference/patterns/extensions.md)
+**Reference:** [patterns/extensions.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/extensions.md)
 
 ---
 
@@ -1725,7 +1725,7 @@ g_gui:showYesNoDialog({ title = "Confirm", text = "Sure?", callback = fn })
 YesNoDialog.show(fn, nil, "Sure?", "Confirm")
 ```
 
-**Reference:** [pitfalls/what-doesnt-work.md](../FS25_AI_Coding_Reference/pitfalls/what-doesnt-work.md)
+**Reference:** [pitfalls/what-doesnt-work.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/pitfalls/what-doesnt-work.md)
 
 ---
 
@@ -1733,13 +1733,13 @@ YesNoDialog.show(fn, nil, "Sure?", "Confirm")
 
 For comprehensive documentation on all patterns, see:
 
-- **[FS25 AI Coding Reference](../FS25_AI_Coding_Reference/README.md)** - Complete pattern library
-- **[GUI Dialogs](../FS25_AI_Coding_Reference/patterns/gui-dialogs.md)** - Dialog creation
-- **[Events](../FS25_AI_Coding_Reference/patterns/events.md)** - Multiplayer sync
-- **[Managers](../FS25_AI_Coding_Reference/patterns/managers.md)** - Singleton managers
-- **[Save/Load](../FS25_AI_Coding_Reference/patterns/save-load.md)** - Persistence
-- **[Extensions](../FS25_AI_Coding_Reference/patterns/extensions.md)** - Hooking game classes
-- **[What Doesn't Work](../FS25_AI_Coding_Reference/pitfalls/what-doesnt-work.md)** - Common mistakes
+- **[FS25 AI Coding Reference](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/README.md)** - Complete pattern library
+- **[GUI Dialogs](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/gui-dialogs.md)** - Dialog creation
+- **[Events](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/events.md)** - Multiplayer sync
+- **[Managers](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/managers.md)** - Singleton managers
+- **[Save/Load](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/save-load.md)** - Persistence
+- **[Extensions](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/patterns/extensions.md)** - Hooking game classes
+- **[What Doesn't Work](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/pitfalls/what-doesnt-work.md)** - Common mistakes
 
 ---
 
@@ -1890,8 +1890,8 @@ When integrating your mod with UsedPlus:
 
 ## Support & Resources
 
-- **UsedPlus GitHub**: [FS25_UsedPlus Repository](https://github.com/your-repo-here)
-- **FS25 AI Coding Reference**: [Pattern Library](../FS25_AI_Coding_Reference/README.md)
+- **UsedPlus GitHub**: [FS25_UsedPlus Repository](https://github.com/XelaNull/FS25_UsedPlus)
+- **FS25 AI Coding Reference**: [Pattern Library](https://github.com/XelaNull/FS25_UsedPlus/blob/main/FS25_AI_Coding_Reference/README.md)
 - **FS25 Community LUADOC**: [API Documentation](https://github.com/umbraprior/FS25-Community-LUADOC)
 - **FS25 Lua Source**: [Raw Source Archive](https://github.com/Dukefarming/FS25-lua-scripting)
 
@@ -1899,7 +1899,7 @@ When integrating your mod with UsedPlus:
 
 ## Compatibility Notes
 
-See [COMPATIBILITY.md](../COMPATIBILITY.md) for detailed information on how UsedPlus integrates with other popular mods:
+See [COMPATIBILITY.md](https://github.com/XelaNull/FS25_UsedPlus/blob/main/COMPATIBILITY.md) for detailed information on how UsedPlus integrates with other popular mods:
 
 - **Real Vehicle Breakdowns (RVB)** - Deeply integrated (DNA affects part lifetimes)
 - **Use Up Your Tyres (UYT)** - Deeply integrated (Quality affects wear rate)

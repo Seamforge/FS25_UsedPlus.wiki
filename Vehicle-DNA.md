@@ -683,4 +683,4 @@ Because you won't either.
 
 *Last updated: 2026-01-27*
 *Part of the FS25_UsedPlus mod documentation*
-*For more information, see [README.md](../README.md) and [WORKHORSE_LEMON_SCALE.md](../docs/WORKHORSE_LEMON_SCALE.md)*
+*For more information, see the [README](https://github.com/XelaNull/FS25_UsedPlus/blob/main/README.md) and [Workhorse/Lemon Scale](https://github.com/XelaNull/FS25_UsedPlus/blob/main/docs/WORKHORSE_LEMON_SCALE.md)*

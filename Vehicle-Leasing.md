@@ -916,5 +916,5 @@ Example:
 
 For more information, see:
 - [Vehicle Financing Guide](Vehicle-Financing.md)
-- [Credit Score System](Credit-Score.md)
-- [Finance Manager Guide](Finance-Manager.md)
+- [Credit Scoring](Credit-Scoring.md)
+- [Quick Start Guide](Quick-Start-Guide.md)

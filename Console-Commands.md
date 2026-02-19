@@ -347,7 +347,7 @@ upPayoffAll                # Emergency recovery
 
 ## Related Pages
 
-- [[Admin Control Panel]] - GUI alternative to console commands
+- [Admin Control Panel (`upAdminCP`)](#upadmincp) - GUI alternative to console commands
 - [[Credit Scoring]] - Understanding credit mechanics
 - [[Malfunctions]] - Malfunction system details
 - [[Service Truck]] - Service Truck discovery and usage
